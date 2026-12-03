@@ -7,10 +7,10 @@
   <br><br>
 
   <!-- 🔗 BOTÕES DE CONTATO -->
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN-AQUI" target="_blank">
+  <a href="https://www.linkedin.com/in/patriciacls" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%238A2BE2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:seu-email@exemplo.com">
+  <a href="mailto:patriciacorreialimma@gmail.com">
     <img src="https://img.shields.io/badge/-Gmail-%239370DB?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
   <a href="https://github.com/patriciacls" target="_blank">
