@@ -2,7 +2,7 @@
 
   <!-- 🖼️ BANNER PERSONALIZADO -->
   <!-- Suba a imagem gerada para o seu repositório (ex: com o nome banner.png) e mantenha a linha abaixo -->
-  <img src="./banner.png" alt="patriciacls - Software Development Analyst | Data Science" width="100%" />
+  <img src="./Gemini_Generated_Image_p92x5zp92x5zp92x.jpg" alt="patriciacls - Software Development Analyst | Data Science" width="100%" />
 
   <br><br>
 
