@@ -89,8 +89,8 @@
   <br><br>
 
   <!-- Gráfico de Atividade -->
-  <a href="https://github.com/patriciacls">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=patriciacls&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" width="95%" />
-  </a>
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=patriciacls&theme=tokyonight" width="100%" />
+</div>
 
 </div>
